@@ -11,9 +11,13 @@
 
 ## refs
 [Github API for Java](https://github-api.kohsuke.org/)
+
 [Coursera cucumber](https://www.coursera.org/learn/black-box-white-box-testing/home/week/3)
+
 [Github Auth](https://dev.to/gr2m/github-api-authentication-personal-access-tokens-53kd)
+
 [Cucumber](https://www.tutorialspoint.com/cucumber/cucumber_scenario_outline.htm)
+
 [More cucumber](https://cucumber.io/docs/guides/10-minute-tutorial/#write-a-scenario)
 
 ## Part 1: Gherkin style test
