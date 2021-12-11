@@ -1,0 +1,16 @@
+# Final exam o(--(
+
+## Links
+* [Final exam topics](https://docs.google.com/document/d/133OsuU157Iw04JUrTW8YQQXoVyDvM8kelU0y_LlAdug/edit#)
+* [Jim’s VAV2021 repo](https://github.com/VAV2021/VAV2021)
+* [Cucumber midterm snippet from Zezay](https://github.com/KU-SKE17/Software-Process-lecture/wiki/Midterm-Code)
+* [World class government](https://github.com/WorldClassProgrammers/Government-APIs)
+
+[Part 1: Gherkin style test](https://github.com/GifperTC/VAV2021-final/wiki/_new#part-1-gherkin-style-test)
+[Part 2: Web app test](https://github.com/GifperTC/VAV2021-final/wiki/_new#part-2-web-app-test)
+
+## Part 1: Gherkin style test
+
+Github API
+
+## Part 2: Web app test
