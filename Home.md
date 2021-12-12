@@ -24,10 +24,19 @@
 
 Github API
 
-```java
-GitHub githubAuthAsInst = new GitHubBuilder()
-                          .withAppInstallationToken(appInstallationToken.getToken())
-                          .build();
-```
+[Overview](https://docs.github.com/en/rest/overview/resources-in-the-rest-api)
+
+[Getting started](https://docs.github.com/en/rest/guides/getting-started-with-the-rest-api)
+
+1. Create access token
+
+[In Here](https://github.com/settings/tokens)
+
+Scope -> repo
+
+2. Install help plugin in IntelliJ
+
+* Gherkin
+* Cucumber for Java
 
 ## Part 2: Web app test
